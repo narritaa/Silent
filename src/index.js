@@ -1,0 +1,21 @@
+export { Character, AnimeCharacter } from './core/character.js';
+export { Stage } from './core/stage.js';
+export { VFXSystem } from './core/vfx.js';
+export { EventEmitter } from './core/events.js';
+export { Registry } from './core/registry.js';
+export * as math from './core/math.js';
+
+export { PAL, BGS, RIM_COLORS, PaletteRegistry } from './body/palettes.js';
+export { GenderRegistry, resolveGenderMorph } from './gender/index.js';
+export { PoseRegistry, POSES } from './rig/pose-library.js';
+export { IK, HAND_POSES, ik2, solveArmReach } from './rig/ik.js';
+export { OrganRegistry, ORGAN_LAYERS, solveAnatomy, renderXRay } from './organs/index.js';
+export { PART_TO_ORGAN_MAP, TARGETABLE_PARTS, resolveTargetPoint, hitTestPart } from './organs/hitboxes.js';
+export { ExpressionRegistry, blendExpressions } from './expressions/index.js';
+export { MarkRegistry, renderMarksForBone } from './marks/index.js';
+export { HairRegistry } from './body/hair/index.js';
+export { ClothesRegistry, getClothesBySlot } from './clothes/index.js';
+export { AccessoryRegistry } from './accessories/index.js';
+export { JewelryRegistry } from './jewelry/index.js';
+export { ActionRegistry, ActionRunner, easeOutBack, easeOutExpo, easeInOutCubic } from './actions/index.js';
+export { ReactiveShell, AutonomousShell, DIALOGUES, ZONE_NAMES } from './shell/index.js';
